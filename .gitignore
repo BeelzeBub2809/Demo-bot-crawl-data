@@ -1,0 +1,14 @@
+venv/
+.env
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+data/raw/*
+data/processed/*
+data/output/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/output/.gitkeep
+.pytest_cache/
+.mypy_cache/
